@@ -180,7 +180,7 @@ var L = [
  role:'Observer; physical therapy aide.',links:[],
  imgs:[['archive/clinical/neuro-team.jpg','With the therapists · NEURO Studio, Osaka'],['archive/clinical/professional-pt-ny.jpg','Professional Physical Therapy · Kew Gardens, NY · Oct 2023'],['archive/clinical/service-2023.jpg','With fellow service workers · Late 2023']]},
 ];
-/* top-level groups: Research (studies and placements), Extracurricular (CogSci:IN study projects and talks),
+/* top-level groups: Research (studies and placements), Activity (CogSci:IN study projects and talks),
    Practice (ventures, societies, team), Clinic */
 L.forEach(function (p) { p.cat = p.soc ? 'extra' : (p.cat === 'social' || p.cat === 'community') ? 'practice' : p.cat; });
 return L;

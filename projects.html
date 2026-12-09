@@ -58,7 +58,7 @@ a{color:inherit}button{font:inherit;color:inherit}img{display:block;max-width:10
 <body>
 <header class="nav">
   <a href="./" class="mark">SUHO HYUN <span>현수호</span></a>
-  <nav aria-label="Sections"><a href="./#path">Disciplines</a><a href="./#work">Research</a><a href="projects.html" aria-current="page">Projects</a><a href="./#practice">Practice</a><a href="./#next">Next</a><a href="./#contact">Contact</a></nav>
+  <nav aria-label="Sections"><a href="./#path">Disciplines</a><a href="./#work">Research</a><a href="./#projects">Projects</a><a href="./#practice">Practice</a><a href="./#next">Next</a><a href="./#contact">Contact</a></nav>
   <div class="tools"><a class="pill" href="Suho_Hyun_CV.pdf" target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span></a><a class="vswitch" href="reading.html"><span>Reading mode</span><i aria-hidden="true"></i></a></div>
 </header>
 
@@ -214,7 +214,8 @@ const md = s => esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
 const ym = s => s ? +s.slice(0,4) + (+s.slice(5,7)-1)/12 : 9999;
 const col = p => DISC[p.d[0]][1];
 const sorted = [...P].sort((a,b)=> ym(b.e||'9999-12')-ym(a.e||'9999-12') || ym(b.s)-ym(a.s));
-const st = {cat:'all', disc:new Set(), q:'', view: /view=timeline/.test(location.search) ? 'list' : 'grid'};
+const CAT0 = new URLSearchParams(location.search).get('cat');
+const st = {cat: CATS.some(c=>c[0]===CAT0) ? CAT0 : 'all', disc:new Set(), q:'', view: /view=timeline/.test(location.search) ? 'list' : 'grid'};
 
 $('#sub').textContent = `${P.length} projects, ${Math.min(...P.map(p=>+p.s.slice(0,4)))}–2026: research, reviews, social innovation, societies and the clinic. Each one states my role as it was.`;
 

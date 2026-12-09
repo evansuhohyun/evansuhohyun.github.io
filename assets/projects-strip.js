@@ -33,6 +33,8 @@
   '.pf-count b{color:#fff;font-weight:500}' +
   '.pf-all{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 18px;border-radius:99px;background:#fff;color:#0b0e14;font:500 13.5px/1 var(--f-body);text-decoration:none;transition:transform .16s ease-out}' +
   '.pf-all:active{transform:scale(.97)}' +
+  '.rr-all{position:absolute;right:var(--pad);top:clamp(84px,13vh,130px);z-index:12}' +
+  '@media (max-width:860px){.rr-all{top:auto;bottom:56px;right:var(--pad);height:36px;padding:0 14px;font-size:12.5px}}' +
   '.pf .rr-hint{bottom:clamp(36px,7vh,80px)}' +
   '@media (max-width:860px){.pf-head{bottom:22px}.pf-head h2{font-size:34px;margin:4px 0}.pf-head p.sub{display:none}.pf-side{bottom:22px}.pf-count{display:none}.pf .rr-card{top:52%}}' +
   /* reduced motion: a plain row of cards */
@@ -67,8 +69,8 @@
       var ph = p.imgs.length
         ? '<span class="rr-photo"><img src="' + img(p.imgs[0][0]) + '" alt="" loading="lazy" decoding="async"' + (p.photo ? ' style="object-position:50% 35%"' : '') + '></span>'
         : '<span class="rr-photo none"><em>' + esc(p.em || p.title) + '</em></span>';
-      return '<a class="rr-card" href="projects.html#' + p.id + '" data-i="' + i + '" style="--c:' + COL[p.d[0]] + '" aria-label="' + esc(p.title + '. ' + p.when + '. ' + p.role) + '">' +
-        ph + '<span class="rr-label"><small>' + esc(p.when) + '</small><b>' + esc(p.title) + '</b><i>' + esc(p.role) + '</i></span></a>';
+      return '<button type="button" class="rr-card" data-i="' + i + '" style="--c:' + COL[p.d[0]] + '" aria-haspopup="dialog" aria-label="' + esc(p.title + '. ' + p.when + '. ' + p.role) + '">' +
+        ph + '<span class="rr-label"><small>' + esc(p.when) + '</small><b>' + esc(p.title) + '</b><i>' + esc(p.role) + '</i></span></button>';
     }).join('');
     sec.innerHTML =
       '<div class="rr-stage">' +
@@ -80,7 +82,7 @@
         '<p class="rr-hint">Keep scrolling <span aria-hidden="true">↓</span></p>' +
         '<div class="pf-head"><p class="label">Study projects</p><h2>Projects</h2>' +
         '<p class="sub">' + N + ' CogSci:IN study projects and talks, ' + first + '–2026: reviews, proposals and team projects. Each one says what it was.</p></div>' +
-        '<div class="pf-side"><p class="pf-count"><b>01</b> / ' + String(N).padStart(2, '0') + '</p><a class="pf-all" href="projects.html">All ' + window.PROJECTS.length + ' projects <span aria-hidden="true">→</span></a></div>' +
+        '<div class="pf-side"><p class="pf-count"><b>01</b> / ' + String(N).padStart(2, '0') + '</p><a class="pf-all" href="projects.html">See all ' + window.PROJECTS.length + ' <span aria-hidden="true">→</span></a></div>' +
       '</div>';
     var gap = document.createElement('div');
     gap.className = 'pf-gap'; gap.setAttribute('aria-hidden', 'true');
@@ -152,11 +154,69 @@
     /* the centre card opens its project; a side card first comes to the centre, as in Research */
     sec.addEventListener('click', function (e) {
       var a = e.target.closest('.rr-card'); if (!a) return;
-      var i = +a.dataset.i; if (i === cur) return;
-      e.preventDefault();
+      var i = +a.dataset.i; e.preventDefault();
+      if (i === cur) { openPanel(list[i], a); return; }
       var r = sec.getBoundingClientRect();
       scrollTo({ top: r.top + scrollY + i / (N - 1) * (r.height - innerHeight), behavior: 'smooth' });
     });
+
+    /* ---- detail panel: the Research panel (.rp-wrap / .rp from the site's CSS), opened from the card ---- */
+    var url = function (h) { return /^https?:/.test(h) ? h : h; };
+    var md = function (t) { return esc(t).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>'); };
+    var layer = null, back = null;
+    function openPanel(p, from) {
+      closePanel(true); back = from;
+      var k = function (t, b) { return b ? '<p class="rp-k">' + t + '</p>' + b : ''; };
+      var text = '<p class="rc-when">' + esc(p.when) + '</p><h3>' + esc(p.title) + '</h3>' +
+        '<p class="rp-lab">' + esc(p.lab).replace(/Prof\. /g, 'Prof.&nbsp;') + '</p>' +
+        '<p class="rp-sum">' + md(p.sum) + '</p>' +
+        k('Background', p.bg && '<p>' + md(p.bg) + '</p>') +
+        k('What was done', p.how && '<p>' + md(p.how) + '</p>') +
+        k(p.resk || 'Main results', p.res && '<ul class="rp-res">' + p.res.map(function (x) { return '<li>' + md(x) + '</li>'; }).join('') + '</ul>') +
+        '<p class="rp-k">Role and output</p><p>' + md(p.role) + '</p>' +
+        (p.links.length ? '<p class="rp-links">' + p.links.map(function (l) { return '<a href="' + esc(url(l[1])) + '" target="_blank" rel="noreferrer">' + esc(l[0]) + ' ↗</a>'; }).join('') + '</p>' : '');
+      var media = p.imgs.length ? p.imgs.map(function (m) {
+          return '<figure class="pic"><button type="button" class="zoom" aria-label="Enlarge: ' + esc(m[1]) + '"><img src="' + img(m[0]) + '" alt="' + esc(m[1]) + '" loading="lazy"></button><figcaption>' + esc(m[1]) + '</figcaption></figure>';
+        }).join('') : '<p class="rp-none">No poster or photo for this entry.</p>';
+      layer = document.createElement('div');
+      layer.className = 'rp-wrap'; layer.setAttribute('data-lenis-prevent', '');
+      layer.innerHTML = '<div class="rp" role="dialog" aria-modal="true" aria-label="' + esc(p.title) + '" style="--c:' + COL[p.d[0]] + '">' +
+        '<button type="button" class="rp-x" aria-label="Close">×</button><div class="rp-text">' + text + '</div><div class="rp-media">' + media + '</div></div>';
+      document.body.appendChild(layer);
+      var rp = layer.querySelector('.rp'); layer.querySelector('.rp-x').focus({ preventScroll: true });
+      if (from && !reduced) { /* grow out of the card, as the Research panel does */
+        var f = from.getBoundingClientRect(), n = rp.getBoundingClientRect();
+        rp.style.transformOrigin = '0 0'; rp.style.transition = 'none';
+        rp.style.transform = 'translate(' + (f.left - n.left) + 'px, ' + (f.top - n.top) + 'px) scale(' + Math.max(.02, f.width / n.width) + ', ' + Math.max(.02, f.height / n.height) + ')';
+        requestAnimationFrame(function () { requestAnimationFrame(function () { rp.style.transition = 'transform 360ms cubic-bezier(.23,1,.32,1)'; rp.style.transform = 'none'; }); });
+      }
+      layer.addEventListener('click', function (e) {
+        if (e.target === layer || e.target.closest('.rp-x')) { closePanel(); return; }
+        var z = e.target.closest('.zoom'); /* the site's own image zoom */
+        if (z) dispatchEvent(new CustomEvent('zoom', { detail: z.querySelector('img') }));
+      });
+    }
+    function closePanel(quiet) {
+      if (!layer) return; layer.remove(); layer = null;
+      if (!quiet && back) back.focus({ preventScroll: true });
+    }
+    /* Research gets the same way out: a button to the full list, filtered to research */
+    var rStage = work.querySelector('.rr-stage');
+    if (rStage && !rStage.querySelector('.rr-all')) {
+      var nR = window.PROJECTS.filter(function (p) { return p.cat === 'research'; }).length;
+      var ra = document.createElement('a');
+      ra.className = 'pf-all rr-all'; ra.href = 'projects.html?cat=research';
+      ra.innerHTML = 'See all research <span aria-hidden="true">→</span>';
+      rStage.appendChild(ra);
+    }
+    /* arriving at ./#projects from another page: go there once the intro has let go of the scroll */
+    if (location.hash === '#projects') {
+      var tries = 0, go = setInterval(function () {
+        var c = document.documentElement.className;
+        if (!/locked|lenis-stopped/.test(c) || ++tries > 40) { clearInterval(go); scrollTo({ top: sec.getBoundingClientRect().top + scrollY, behavior: 'instant' }); }
+      }, 200);
+    }
+    addEventListener('keydown', function (e) { if (e.key === 'Escape' && layer && !document.documentElement.classList.contains('zoomed')) closePanel(); });
     return true;
   }
 

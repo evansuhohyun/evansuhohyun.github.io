@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Projects · Suho Hyun — Rehabilitation Science</title>
+<meta name="description" content="Projects of Suho Hyun (현수호): research, reviews and talks, social innovation, societies and clinical work. Each entry states the role as it was." />
+<meta name="theme-color" content="#07090c" />
+<link rel="canonical" href="https://evansuhohyun.github.io/projects.html" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Projects · Suho Hyun" />
+<meta property="og:description" content="Research, reviews, social innovation and community work across the disciplines that meet in rehabilitation." />
+<meta property="og:url" content="https://evansuhohyun.github.io/projects.html" />
+<meta property="og:image" content="https://evansuhohyun.github.io/og.jpg" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Noto+Sans+KR:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" />
+<style>
+/* Tokens and components copied from the visual site (assets/main-*.css): .nav, .pill, .rr-head, .rr-disc, .rr-card, .rp */
+:root{
+  --bg:#07090c;--ink:#eef0f4;--ink-2:#b2b8c6;--ink-3:#7b8395;--rule:#ffffff1a;
+  --surface:#0e1118;--line:#ffffff24;--muted:#9aa3b6;--accent:#86a2ff;
+  --c-pt:#33c2b4;--c-neuro:#9d90ff;--c-psych:#ff8a4c;--c-eng:#6b9bff;--c-sport:#f2c14a;--c-access:#4fc983;
+  --f-body:"Geist","Noto Sans KR","Helvetica Neue",Arial,sans-serif;
+  --f-disp:"Geist","Noto Sans KR","Helvetica Neue",Arial,sans-serif;
+  --f-serif:"Newsreader","Noto Serif KR",Georgia,serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --pad:clamp(20px,5.5vw,88px);--ease:cubic-bezier(.23,1,.32,1);
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);-webkit-font-smoothing:antialiased}
+body{overflow-x:clip}
+::selection{background:var(--accent);color:#05070b}
+a{color:inherit}button{font:inherit;color:inherit}img{display:block;max-width:100%}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* top bar — same as the home page */
+.nav{z-index:50;padding:16px var(--pad);display:flex;justify-content:space-between;align-items:center;gap:16px;position:fixed;top:0;left:0;right:0}
+.nav:before{content:"";pointer-events:none;z-index:-1;background:linear-gradient(#05070bcc,#0000);position:absolute;inset:0 0 -28px}
+.mark{font-weight:600;font-size:13px;letter-spacing:.08em;text-decoration:none}
+.mark span{font-weight:400;letter-spacing:0;color:var(--ink-2);margin-left:6px}
+.nav nav{gap:28px;display:flex}
+.nav nav a{color:var(--ink-2);padding:6px 0;font-size:13px;text-decoration:none;position:relative}
+.nav nav a:after{content:"";background:var(--ink);transform-origin:100%;height:1px;transition:transform .45s var(--ease);position:absolute;bottom:2px;left:0;right:0;transform:scaleX(0)}
+.nav nav a:hover,.nav nav a[aria-current]{color:var(--ink)}
+.nav nav a:hover:after,.nav nav a[aria-current]:after{transform-origin:0;transform:scaleX(1)}
+.tools{align-items:center;gap:8px;display:flex}
+.pill{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 13px;border:1px solid var(--line);border-radius:99px;font-size:12px;text-decoration:none;background:#ffffff08;transition:background .3s;cursor:pointer}
+.pill:hover{background:#ffffff14}
+.vswitch{display:inline-flex;align-items:center;gap:10px;font-size:12px;text-decoration:none;color:var(--ink-2)}
+.vswitch i{width:36px;height:20px;border-radius:99px;background:#ffffff1f;position:relative}
+.vswitch i:after{content:"";position:absolute;left:3px;top:3px;width:14px;height:14px;border-radius:50%;background:#fff}
+@media (max-width:860px){.nav nav{display:none}.vswitch span{display:none}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <a href="./" class="mark">SUHO HYUN <span>현수호</span></a>
+  <nav aria-label="Sections"><a href="./#path">Disciplines</a><a href="./#work">Research</a><a href="projects.html" aria-current="page">Projects</a><a href="./#practice">Practice</a><a href="./#next">Next</a><a href="./#contact">Contact</a></nav>
+  <div class="tools"><a class="pill" href="Suho_Hyun_CV.pdf" target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span></a><a class="vswitch" href="reading.html"><span>Reading mode</span><i aria-hidden="true"></i></a></div>
+</header>
+
+<style>
+/* head: .rr-head + the purple disc with curved type (.rr-disc) */
+.hero{position:relative;height:min(74vh,680px);min-height:520px;overflow:hidden;border-bottom:1px solid var(--rule)}
+.rr-head{position:absolute;left:var(--pad);top:clamp(84px,13vh,130px);z-index:2;max-width:34ch}
+.kick{font:500 11px/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--ink-3);margin:0}
+.rr-head h1{font:800 clamp(40px,6vw,92px)/.9 var(--f-disp);letter-spacing:-.055em;margin:10px 0 8px}
+.rr-head p.sub{color:var(--muted);margin:0;font-size:15px;line-height:1.6}
+.rr-disc{--c:var(--c-neuro);position:absolute;left:50%;top:100%;aspect-ratio:1;width:min(118vh,1180px);border-radius:50%;margin:calc(min(118vh,1180px)/-3.4) 0 0 calc(min(118vh,1180px)/-2);background:radial-gradient(circle at 50% 0,#1d1750,#0d0b26 60%);box-shadow:0 0 120px color-mix(in srgb,var(--c) 28%,transparent),inset 0 0 0 1px #ffffff1a;transition:box-shadow .6s}
+.rr-disc svg{width:100%;height:100%;animation:spin 140s linear infinite}
+.rr-disc text{font:700 62px var(--f-disp);letter-spacing:.02em;fill:color-mix(in srgb,var(--c) 75%,#fff);transition:fill .6s}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (max-width:640px){.hero{height:440px;min-height:0}.rr-disc{width:900px;margin:-150px 0 0 -450px}.rr-disc text{font-size:54px}}
+</style>
+<section class="hero" aria-label="Projects">
+  <div class="rr-head">
+    <p class="kick">05 — Projects</p>
+    <h1>Projects</h1>
+    <p class="sub" id="sub"></p>
+  </div>
+  <div class="rr-disc" id="disc" aria-hidden="true"><svg viewBox="0 0 1000 1000"><defs><path id="ring" d="M500,500 m-410,0 a410,410 0 1,1 820,0 a410,410 0 1,1 -820,0"/></defs><text><textPath href="#ring">RESEARCH · REVIEWS · SOCIAL INNOVATION · SOCIETIES · CLINIC · RESEARCH · REVIEWS · </textPath></text></svg></div>
+</section>
+
+<style>
+/* controls in the site's pill vocabulary */
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+.ctl{position:relative;z-index:3;margin-top:28px;display:grid;gap:12px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips .pill{height:34px;padding:0 15px;font-size:13px;color:var(--ink-2)}
+.chips .pill b{font:500 10.5px var(--f-mono);color:var(--ink-3)}
+.pill[aria-pressed=true]{background:var(--ink);color:#07090c;border-color:var(--ink)}
+.pill[aria-pressed=true] b{color:#07090c99}
+.dpill{--c:#fff}
+.dpill i{width:7px;height:7px;border-radius:50%;background:var(--c)}
+.dpill[aria-pressed=true]{background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--ink);border-color:var(--c)}
+.seg{display:flex;gap:4px;padding:3px;border:1px solid var(--line);border-radius:99px;background:#ffffff08}
+.seg button{height:28px;padding:0 13px;border:0;border-radius:99px;background:none;font-size:12px;color:var(--ink-2);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:#07090c}
+.search input{width:min(300px,80vw);height:34px;border-radius:99px;border:1px solid var(--line);background:#ffffff08;color:var(--ink);padding:0 14px;font:inherit;font-size:13px;outline:none}
+.search input:focus{border-color:#ffffff66}
+.search input::placeholder{color:var(--ink-3)}
+.count{font:500 11px/1.3 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+@media (max-width:640px){.chips.cats{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 calc(var(--pad)*-1);padding:0 var(--pad)}.chips.cats::-webkit-scrollbar{display:none}.chips .pill{flex:none}}
+</style>
+<div class="wrap ctl">
+  <div class="row"><div class="chips cats" id="cats" role="group" aria-label="Category"></div>
+    <div class="seg" role="group" aria-label="View"><button type="button" data-view="grid" aria-pressed="true">Cards</button><button type="button" data-view="list" aria-pressed="false">Timeline</button></div></div>
+  <div class="row"><div class="chips" id="discs" role="group" aria-label="Discipline"></div>
+    <label class="search"><span class="sr">Search</span><input id="q" type="search" placeholder="Search  /" autocomplete="off"></label></div>
+  <p class="count" id="count"></p>
+</div>
+
+<style>
+/* cards: .rr-card, laid out in a grid instead of the orbit */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px;padding:26px 0 40px}
+.rr-card{--c:var(--accent);border:1px solid var(--line);background:var(--surface);color:inherit;text-align:left;cursor:pointer;border-radius:22px;padding:0;overflow:hidden;box-shadow:0 34px 70px -30px #000;transition:opacity .3s,border-color .3s,box-shadow .3s,transform .5s var(--ease);text-decoration:none;display:block;opacity:0;transform:translateY(16px) rotate(var(--r,0deg));animation:rise .8s var(--ease) forwards;animation-delay:calc(var(--i,0)*45ms)}
+@keyframes rise{to{opacity:1;transform:none}}
+.rr-card:hover,.rr-card:focus-visible{border-color:var(--c);box-shadow:0 34px 70px -30px #000,0 0 0 5px color-mix(in srgb,var(--c) 22%,transparent);outline:none}
+.rr-photo{aspect-ratio:4/3.5;background:#fff;display:block;overflow:hidden}
+.rr-photo img{object-fit:cover;object-position:50% 0;width:100%;height:100%;transition:transform .5s var(--ease);display:block}
+.rr-photo.photo img{object-position:50% 35%}
+.rr-card:hover .rr-photo img{transform:scale(1.04)}
+.rr-photo.none{background:radial-gradient(circle at 30% 20%,color-mix(in srgb,var(--c) 70%,#fff),var(--c) 55%,#2a1d7a);place-items:center;display:grid;padding:18px}
+.rr-photo.none em{font:italic 400 clamp(26px,2.6vw,36px)/1.02 var(--f-serif);color:#0c0a24;text-align:center}
+.rr-label{padding:14px 18px 18px;display:block}
+.rr-label small{font:500 10.5px/1.3 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--c);display:block}
+.rr-label b{font:600 clamp(16px,1.45vw,20px)/1.2 var(--f-disp);letter-spacing:-.02em;margin:8px 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.rr-label i{font:400 12.5px/1.4 var(--f-body);color:var(--muted);font-style:normal;display:block}
+.more{display:block;margin-top:12px;font:500 10.5px/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:#dfe4ea}
+
+/* timeline: rows in the .rp-res rule style */
+.list{list-style:none;margin:0;padding:26px 0 40px}
+.yr{font:800 clamp(34px,4vw,56px)/1 var(--f-disp);letter-spacing:-.05em;color:var(--ink-3);margin:34px 0 6px}
+.li{--c:var(--accent);display:grid;grid-template-columns:170px 1fr 110px;gap:22px;align-items:center;border-top:1px solid var(--line);padding:16px 0;text-decoration:none;cursor:pointer;opacity:0;animation:rise .6s var(--ease) forwards;animation-delay:calc(var(--i,0)*25ms)}
+.li small{font:500 10.5px/1.4 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--c)}
+.li b{font:600 18px/1.25 var(--f-disp);letter-spacing:-.02em;display:block}
+.li i{font:400 13px/1.45 var(--f-body);color:var(--muted);font-style:normal;display:block;margin-top:4px}
+.li .th{aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.li .th img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.li .th.none{background:radial-gradient(circle at 30% 20%,color-mix(in srgb,var(--c) 70%,#fff),var(--c) 55%,#2a1d7a)}
+.li:hover b{text-decoration:underline;text-decoration-color:var(--c);text-underline-offset:4px}
+@media (max-width:700px){.li{grid-template-columns:1fr}.li .th{display:none}}
+.empty{color:var(--muted);padding:60px 0;text-align:center;font-size:14px}
+footer{border-top:1px solid var(--rule);margin-top:40px;padding:28px var(--pad) 56px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-3)}
+footer a{color:var(--ink-2)}
+</style>
+<main class="wrap" id="out" aria-live="polite"></main>
+<footer><span>Suho Hyun · Rehabilitation science portfolio 2026</span><span><a href="./">Visual version</a> · <a href="reading.html">Reading version</a> · evansuhohyun@yonsei.ac.kr</span></footer>
+
+<style>
+/* detail panel: .rp-wrap / .rp, as on the home page */
+.rp-wrap{position:fixed;inset:0;z-index:58;display:grid;place-items:center;padding:clamp(14px,3vw,40px);background:color-mix(in srgb,var(--bg) 72%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);animation:fade .2s ease-out}
+@keyframes fade{from{opacity:0}}
+.rp{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,3vw,44px);width:min(1120px,100%);max-height:100%;overflow-y:auto;padding:clamp(22px,3vw,44px);border:1px solid var(--line);border-radius:20px;background:var(--surface);will-change:transform;overscroll-behavior:contain}
+.rp-x{position:absolute;top:14px;right:14px;width:34px;height:34px;border:1px solid var(--line);border-radius:50%;background:#0b0e14;color:#fff;font:400 18px/1 var(--f-body);cursor:pointer;transition:transform .16s ease-out;z-index:2}
+.rp-x:active{transform:scale(.94)}
+.rp-x:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.rc-when{font:500 15px/1.3 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--c);margin:0 0 14px!important}
+.rp h3{font:600 clamp(28px,3.4vw,48px)/1.08 var(--f-disp);letter-spacing:-.03em;margin:0 0 10px}
+.rp p{margin:0 0 12px;font-size:15.5px;line-height:1.55}
+.rp-lab{color:var(--muted);font-size:14px!important}
+.rp-k{letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font:500 11px/1.3 var(--f-mono)!important;margin-top:22px!important}
+.rp-res{margin:0 0 4px;padding:0;font-size:14.5px;line-height:1.5;list-style:none}
+.rp-res li{border-top:1px solid var(--line);padding:7px 0}
+.rp-res li b{font-weight:600}
+.rp-tags{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 14px}
+.rp-tags span{display:inline-flex;align-items:center;gap:6px;font:500 10.5px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:6px 10px}
+.rp-tags span i{width:6px;height:6px;border-radius:50%;background:var(--d)}
+.rp-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px!important}
+.rp-links a{background:#fff;color:#0b0e14;font:500 13px/1 var(--f-body);border-radius:8px;padding:9px 14px;text-decoration:none;transition:transform .16s ease-out}
+.rp-links a:active{transform:scale(.97)}
+.rp mark{color:inherit;background:none;box-shadow:inset 0 -.42em 0 color-mix(in srgb,var(--accent) 38%,transparent)}
+.rp-media{display:grid;gap:12px;align-content:start}
+.pic{margin:0}
+.zoom{display:block;width:100%;padding:0;border:0;border-radius:10px;overflow:hidden;background:#fff;cursor:zoom-in}
+.zoom img{width:100%;height:auto;max-height:62vh;object-fit:contain;background:#fff;display:block}
+.pic figcaption{font-size:12.5px;line-height:1.4;color:var(--muted);margin-top:7px}
+.rp-none{display:grid;place-items:center;min-height:220px;padding:24px;border:1px dashed var(--line);border-radius:12px;text-align:center;color:var(--muted);font-size:13.5px!important}
+.rp-nav{grid-column:1/-1;display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:16px}
+.rp-nav button{background:none;border:0;color:var(--muted);font:500 11px/1.4 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;cursor:pointer;text-align:left;max-width:48%}
+.rp-nav button:last-child{text-align:right}
+.rp-nav button:hover{color:var(--ink)}
+@media (max-width:860px){.rp{grid-template-columns:1fr}}
+/* image zoom */
+.lb{position:fixed;inset:0;z-index:90;display:grid;place-items:center;background:#030406f0;cursor:zoom-out;animation:fade .2s ease-out}
+.lb img{max-width:min(1400px,94vw);max-height:86vh;object-fit:contain;background:#fff;border-radius:6px}
+.lb p{position:absolute;left:0;right:0;bottom:18px;text-align:center;margin:0;font-size:12.5px;color:var(--ink-2);padding:0 20px}
+</style>
+<div id="layer"></div>
+
+<script>
+{
+/* On the site itself images are relative; anywhere else they are read from the live site. */
+const LOCAL = /evansuhohyun\.github\.io$/.test(location.hostname) || /^(localhost|127\.0\.0\.1)$/.test(location.hostname) || location.protocol === 'file:';
+const BASE = LOCAL ? '' : 'https://evansuhohyun.github.io/';
+const IMG = p => BASE + 'media/' + p.replace(/\.(jpe?g|png)$/i, '.webp');
+const URL_ = h => /^https?:/.test(h) ? h : BASE + h;
+
+const DISC = {sport:['Sport','var(--c-sport)'],pt:['Physiotherapy','var(--c-pt)'],eng:['Engineering','var(--c-eng)'],neuro:['Neuroscience','var(--c-neuro)'],psych:['Psychology','var(--c-psych)'],access:['Community','var(--c-access)']};
+const CATS = [['all','All'],['research','Research'],['reviews','Reviews & talks'],['social','Social innovation'],['community','Societies & teams'],['clinical','Clinical']];
+
+/* Text is the text published on the visual site (Research panel) and the reading version. */
+const P = [
+{id:'community-eeg',cat:'research',d:['neuro','psych','access'],s:'2026-06',e:null,when:'Jun 2026 – now',em:'bioRxiv preprint 2026',
+ title:'Community-based EEG study of adults with developmental disabilities',lab:'Yonsei Social Engagement Fund, with Yunjeong Jeong.',
+ sum:'A probabilistic reversal learning task with resting-state EEG at a community day-service center.',
+ bg:'Unexpected changes in rules or surroundings often come before challenging behavior in adults with developmental disabilities, yet how they respond to such changes has rarely been measured.',
+ how:'At a community day-service center, 12 adults completed a probabilistic reversal learning task, in which the correct choice switches without warning. Nine of them also had resting-state EEG recorded with a 14-channel wireless headset. My part: conceptualization, data collection with participants, and review and editing of the manuscript.',
+ res:['Total errors were similar across the 12 participants (31 to 57).','How they erred differed widely: a switch bias index, which sets perseverative against regressive errors, ranged from −0.96 to +0.91.','The resting-state EEG measures were stable between runs (reliability .82 to .99).','A pilot: the sample is small, and the associations between EEG and behavior are exploratory and left to the preprint.'],
+ role:'Co-investigator, second author. bioRxiv preprint, Oct 2026.',links:[['bioRxiv preprint (DOI)','https://doi.org/10.64898/2026.10.17.759777']],imgs:[['img/eeg-session.jpg','EEG recording session · head blurred for privacy']],photo:1},
+
+{id:'vestibular-stroke',cat:'research',d:['pt','neuro'],s:'2024-09',e:'2024-09',when:'Sep 2024',
+ title:'Sitting-position vestibular rehabilitation after subacute stroke',lab:"Prof. Yun Hee Sung's Lab, Kyungnam University.",
+ sum:'A randomized trial carried out in the lab: four weeks against conventional physical therapy; the vestibular group improved in sitting balance, reach and gait measures. My own role centered on the poster presentation.',
+ bg:'After a subacute stroke, sitting balance is often impaired by altered perception, poor control of the centre of pressure and trunk asymmetry. Vestibular rehabilitation trains the use of head and body movement information.',
+ how:'Patients were randomized to four weeks of sitting-position vestibular rehabilitation (n = 11; eye–head and head–trunk coordination on progressively less stable surfaces) or conventional physical therapy (n = 12). Trunk control was measured with the Trunk Impairment Scale (TIS), dynamic balance with the modified Functional Reach Test (mFRT), and gait with a wearable sensor (BTS G-Walk).',
+ res:['Dynamic sitting balance and coordination (TIS) improved in the vestibular group.','Reach distance (mFRT) improved.','Gait velocity, cadence and pelvic symmetry improved.','The poster and its published abstract carry the words “study protocol” in the title; the trial itself was carried out in the lab.'],
+ role:'First author and presenter of the poster. Outstanding Poster Award.',links:[['Published abstract (DOI)','https://doi.org/10.1589/jpts.36.Suppl.1_S1_1'],['Meeting abstracts (PDF)','archive/kcj/abstracts-36th-meeting.pdf']],
+ imgs:[['archive/kcj/poster.jpg','Conference poster: sitting-position vestibular rehabilitation after subacute stroke'],['archive/kcj/presenting-2.jpg','Explaining the poster at the 2024 meeting'],['archive/certs/outstanding-poster.jpg','Outstanding Poster Award · The Society of Physical Therapy Science']]},
+
+{id:'senior-thesis',cat:'research',d:['psych','neuro'],s:'2026-03',e:'2026-06',when:'Mar – Jun 2026',
+ title:'From affect to sickness behavior',lab:'Senior thesis, Biological Health Psychology Lab, Yonsei.',
+ sum:'Secondary analysis of a 4-week longitudinal dataset (N = 54) with linear mixed models in R.',
+ bg:'Does weekly affect make people feel sick through inflammation and stress hormones? The thesis tested whether salivary cortisol and CRP carry indirect effects from affect to sickness behavior, and whether interoceptive awareness moderates them.',
+ how:'Secondary analysis of an existing four-week longitudinal dataset (N = 54, 203 weekly observations; I did not collect the data), with linear mixed models in R that separate within-person from between-person effects.',
+ res:['No indirect effect through cortisol or CRP was significant, in same-week, adjacent-week, within-person or between-person models.','Weekly affect kept consistent direct associations with sickness behavior.','Of 192 affect × interoception interaction models, 13 reached uncorrected p < .05, and none survived Benjamini–Hochberg or Bonferroni correction.'],
+ role:'Analysis and write-up. Graded A+.',links:[['Senior thesis (PDF)','archive/thesis/senior-thesis-suho-hyun.pdf']],
+ imgs:[['archive/thesis/cover.jpg','Cover of the senior thesis'],['fig/thesis-indirect.webp','Indirect-effect models'],['fig/thesis-moderation.webp','Interoceptive moderation']]},
+
+{id:'dgist-kcnq',cat:'research',d:['neuro'],s:'2026-01',e:'2026-01',when:'Jan 2026',
+ title:'KCNQ2/3 channel inhibition through the M1 muscarinic receptor',lab:'Brain Signal & Synapse Research Lab, DGIST.',
+ sum:'Training in whole-cell patch-clamp recording with FRET and confocal imaging.',
+ bg:'KCNQ2/3 channels carry the M-current, which restrains neuronal firing. Activating the M1 muscarinic receptor closes them through hydrolysis of the membrane lipid PI(4,5)P₂.',
+ how:'Four weeks of training in whole-cell patch-clamp recording in HEK293T cells, with FRET and confocal imaging of lipid probes.',
+ res:['With M1 receptors co-expressed, Oxo-M (10 µM) inhibited the KCNQ2/3 current by about 82.7%, with a time constant near 12 s.','That time course matched PI(4,5)P₂ hydrolysis measured by FRET (τ = 12.82 s).','KCNQ2/3 channels showed slowly deactivating tail currents, with a half-activation voltage of −17.54 mV.','Training recordings made in the lab, not an independent study.'],
+ role:'Research intern. First-author lab poster.',links:[['Poster (PDF)','archive/dgist/dgist-poster-kcnq23.pdf'],['Data presentation (PDF)','archive/dgist/dgist-data-presentation.pdf'],['Dissertation review (PDF)','archive/dgist/dgist-dissertation-review.pdf']],
+ imgs:[['archive/dgist/poster-1.jpg','Lab poster on KCNQ2/3 channel inhibition'],['fig/dgist-fig1.webp','Poster figure'],['fig/dgist-fig2.webp','Poster figure']]},
+
+{id:'ans-chronic-pain',cat:'research',d:['pt','neuro'],s:'2024-10',e:'2024-11',when:'Oct – Nov 2024',
+ title:'Sympathetic hyperactivity, muscle spindles and motor control in chronic pain',lab:"Prof. Yun Hee Sung's Lab, Kyungnam University.",
+ sum:"Literature synthesis presented to the lab's graduate students.",
+ bg:'Chronic pain, dizziness and motor control problems often occur together. One proposed link is the autonomic nervous system acting on the somatic nervous system.',
+ how:"I reviewed the papers the professor assigned, with additional sources, kept daily research logs, wrote a 35-page report and presented the synthesis to the lab's graduate students.",
+ resk:'What the review covered',res:['How sympathetic hyperactivity changes muscle spindle sensitivity, proprioception and motor control.','Vestibular–autonomic links in chronic BPPV and whiplash-associated disorders.','A literature review: no data were collected.'],
+ role:'Research assistant. 35-page report.',links:[['Project report (PDF)','archive/jisanhak/2024-ans-chronic-pain.pdf']],imgs:[['archive/jisanhak/2024-summary.jpg','Summary page of the chronic pain report']]},
+
+{id:'gait-trainer',cat:'research',d:['eng','pt'],s:'2021-12',e:'2022-09',when:'Dec 2021 – Sep 2022',
+ title:'Usability evaluation of a one-handed indoor mobile gait trainer',lab:'Rehabilitation Assistive Technology Lab, Kyungnam University.',
+ sum:'A National Rehabilitation Center rehabilitation-robot program.',
+ bg:'People with hemiparesis after stroke need gait training devices they can operate with one hand. The lab evaluated the usability of such a device within a National Rehabilitation Center rehabilitation-robot translational research program.',
+ how:'As a student assistant I reviewed background literature on stroke hemiparesis and usability evaluation, helped plan the evaluation scenario (setup, general, step and straight-line modes, finish) and the 5-point Likert usability form, and supported the evaluation sessions with patients.',
+ resk:'Output',res:['A 21-page project report with the summary, daily practice logs and the supervisor’s evaluation.','My part was assistance: the evaluation belonged to the lab.'],
+ role:'Research assistant.',links:[['Project report (PDF)','archive/jisanhak/2022-gait-trainer-usability.pdf']],imgs:[['archive/jisanhak/2022-summary.jpg','Summary page of the gait trainer usability report']]},
+
+{id:'space-bioinformatics',cat:'research',soc:1,d:['neuro'],s:'2026-03',e:'2026-08',when:'Mar – Aug 2026 · CogSci:IN',
+ title:'Spaceflight stress, immune remodeling and the blood–brain barrier',lab:'CogSci:IN Space Neuroscience Bioinformatics Project, which I started and led. A student society activity.',
+ sum:'A team poster joining a 4-hour stress experiment in mice with NASA open data on brains flown for 35 days, to ask how immune shifts in spaceflight relate to the blood–brain barrier. I worked on the concept and the research question; teammates did the analysis.',
+ bg:'Spaceflight combines microgravity, radiation, confinement and disrupted circadian rhythm, which shift the balance of innate and adaptive immunity. Activated neutrophils can damage the tight junctions of the blood–brain barrier, but direct evidence linking the two in spaceflight is limited.',
+ how:'The team joined three sources: flow cytometry in mice after 4 hours of space-simulated stress, transcriptomes of mouse brains flown for 35 days (NASA OSDR-536, flight against ground control), and a targeted literature review.',
+ res:['After 4 hours of space-simulated stress, myeloid cells rose from 13.0% to 45.6%, and neutrophils within them from 32.0% to 76.5% (flow cytometry).','In brains flown for 35 days (OSDR-536), innate-immune and oxidative-stress genes were up (Rac2, C3ar1, Pilrb1, Nfe2l2) and glial support genes down (Aldh1l1, Plp1, Mertk).','The endothelial markers Cldn5 and Pecam1 did not change, so the weakness looks tied to loss of glial support rather than of endothelium.','Pilrb1 and Mertk correlated negatively (r = −0.83, p < .05). One flight animal clustered with the ground controls.','Limits stated on the poster: a 4-hour model beside 35-day flight data, and a small sample.'],
+ role:'Project lead, fourth author. CogSci:IN Poster Award, 1st STEM Union.',links:[['Poster (PDF)','archive/presentations/stem-union-poster.pdf']],
+ imgs:[['archive/presentations/stem-union-poster.jpg','Team poster: spaceflight-associated stress, immune remodeling and blood–brain barrier vulnerability'],['fig/stem-volcano.webp','Fig. 2A of the poster: brain transcriptome, spaceflight against ground control'],['fig/stem-scatter.webp','Fig. 3B of the poster: Pilrb1 against Mertk']]},
+
+/* reviews & talks */
+{id:'space-radiation-review',cat:'reviews',soc:1,d:['neuro'],s:'2025-09',e:'2025-12',when:'Sep – Dec 2025 · CogSci:IN',
+ title:'Space radiation and the brain: a narrative review',lab:'CogSci:IN Space Neuroscience advanced study, Yonsei University. A student society activity.',
+ sum:'A literature review, not an experiment: seven rodent studies on simulated galactic cosmic radiation and what they show about attention, processing speed and memory.',
+ bg:'Beyond low-Earth orbit, astronauts are exposed continuously to galactic cosmic radiation. Ground-based simulations in rodents are the main evidence on what it does to cognition.',
+ how:'A narrative review of seven rodent studies found through PubMed, using proton, mixed-ion and 33-beam simulations, compared by radiation type, behavioral task and neural change.',
+ res:['Attention shifting and cognitive flexibility were impaired across the radiation models.','Slowed processing speed was the most consistent deficit; with re-exposure or added stressors, response times were at least twice as long in several conditions.','Hippocampal memory tasks (novel object recognition, object in updated location) showed lasting impairments that depended on dose, sex and exposure profile.','Proposed mechanisms: a shifted balance of excitation and inhibition in the hippocampus, reduced long-term potentiation, altered prefrontal neurotransmitter networks and fewer immature neurons.','Limits: rodent studies only, with doses and ions that differ between studies.'],
+ role:'First author and presenter of the poster. UIC Science Fair, Dec 2025.',links:[['Poster (PDF)','archive/presentations/uic-fair-poster-space-radiation.pdf'],['Society journal pages (PDF)','archive/journal/cogsciin-journal-2025-2-space-neuroscience.pdf']],
+ imgs:[['archive/presentations/uic-fair-poster-space-radiation.jpg','Poster: space radiation and the brain'],['archive/presentations/uic-fair-photo.jpg','At the poster, UIC Science Fair, Dec 2025']]},
+
+{id:'ptsd-sleep',cat:'reviews',soc:1,d:['neuro','psych'],s:'2025-09',e:'2026-02',when:'Sep 2025 – Feb 2026 · CogSci:IN',
+ title:'Neuroscience of sleep in PTSD: a review poster',lab:'CogSci:IN Neuroanatomy advanced study, which I led. A student society activity.',
+ sum:'A literature review, not an experiment: MRI and SPECT findings on sleep disturbance in PTSD, set against the physiology of REM sleep.',
+ bg:'In PTSD, insomnia and nightmares are core symptoms. The poster asks which structural and functional brain changes go with them.',
+ how:'A review poster built on MRI (voxel-based morphometry) and SPECT findings during symptom provocation, set against a functional model of REM sleep. Its figures are redrawn from the cited papers.',
+ res:['Reduced gray matter volume in the hippocampus and anterior cingulate cortex, among other regions.','Altered regional blood flow during symptom provocation, including hyperactivation of the midbrain.','A proposed sequence: weaker top-down control from the anterior cingulate, a disinhibited amygdala and an over-active arousal system, ending in hyperarousal, insomnia and nightmares.','Sleep disturbance and PTSD symptoms feed each other; the poster argues that treatment should address sleep directly.','A literature review: no data were collected.'],
+ role:'Second author of the poster. CogSci:IN Open Session, Feb 2026.',links:[['Poster (PDF)','archive/presentations/poster-ptsd-sleep.pdf'],['Society journal pages (PDF)','archive/journal/cogsciin-journal-2025-2-neuroanatomy-sleep.pdf']],
+ imgs:[['archive/presentations/poster-ptsd-sleep.jpg','Poster: neuroscience of sleep in PTSD']]},
+
+{id:'motor-behavior',cat:'reviews',soc:1,d:['sport','neuro','psych'],s:'2025-09',e:'2025-12',when:'Sep – Dec 2025 · CogSci:IN',
+ title:'Pain empathy in athletes: an fNIRS paradigm',lab:'CogSci:IN Motor & Behavior project, which I proposed and led. A student society activity.',
+ sum:'A pilot fNIRS paradigm on whether athletic expertise changes prefrontal responses to watching baseball injuries. The experiment was not completed.',
+ bg:'Pain empathy is the process of recognizing another person’s pain as one’s own. Earlier imaging work centred on direct pain stimulation, and studies of athletes were limited to ERP.',
+ how:'A pilot fNIRS paradigm: athletes and non-athletes watch videos of baseball injuries while prefrontal hemodynamic responses are recorded, to ask whether athletic expertise modulates vicarious pain empathy.',
+ resk:'Where it stopped',res:['The experiment was not completed.','The report names the reasons: a research protocol that was not yet specific enough, the methodological limits of fNIRS, and a sample too small to test validity.','Its recommendation: a narrower research question and hypothesis before a new attempt.'],
+ role:'Project lead. Corresponding author of the report abstract.',links:[['Society journal pages (PDF)','archive/journal/cogsciin-journal-2025-2-motor-behavior.pdf']],
+ imgs:[['archive/presentations/abstract-motor-behavior-fnirs.jpg','Abstract of the project report']]},
+
+{id:'pain-review',cat:'reviews',soc:1,d:['neuro','pt','psych'],s:'2025-09',e:'2025-12',when:'Sep – Dec 2025 · CogSci:IN',
+ title:'The neuroscience of pain: a review in Korean',lab:'CogSci:IN personal presentation, 2025-2. A student society activity.',
+ sum:'A literature review in Korean, not an experiment: from nociceptor transduction and ascending pathways to descending PAG–RVM modulation, peripheral and central sensitization, and the cognitive and emotional regulation of chronic pain.',
+ role:'Sole author. CogSci:IN Journal, Vol. 3 (2025-2), pp. 13–26.',links:[['DOI · 10.5281/zenodo.24619189','https://doi.org/10.5281/zenodo.24619189'],['Society journal pages (PDF)','archive/journal/cogsciin-journal-2025-2-pain.pdf'],['Study notes, 14 pages (PDF)','archive/presentations/pain-neuroscience-review.pdf']],
+ imgs:[['archive/presentations/pain-neuroscience-review.jpg','First page of the review: title and abstract']]},
+
+{id:'summer-nt',cat:'reviews',soc:1,d:['neuro','pt'],s:'2025-08',e:'2025-08',when:'Aug 2025 · Summer NT',
+ title:'Nociception and chronic pain: basics of pain physiology',lab:'SYNAPSE NeuroTransmitter (Summer NT), DGIST. A session given for CogSci:IN.',
+ sum:'NeuroTransmitter is the summer symposium of Symposium Synapse, where eight university brain and cognitive science societies met at DGIST; I gave this session for CogSci:IN.',
+ how:'It covers the anatomy and physiology of pain: nociceptors and ion channels, ascending tracts, gate control, descending modulation, sensitization and chronic pain, and what attention and emotion do to it, closing with a discussion block. Only the cover is shown, because the slides reproduce textbook figures.',
+ role:'Speaker. 69 slides, Aug 7 – 9, 2025.',links:[['Symposium Synapse on Instagram','https://www.instagram.com/symposiumsynapse/']],
+ imgs:[['archive/presentations/summer-nt-pain-cover.jpg','Cover slide of the session']]},
+
+{id:'tdcs-aomi',cat:'reviews',soc:1,d:['neuro','pt','sport'],s:'2025-03',e:'2025-05',when:'Mar – May 2025 · CogSci:IN',
+ title:'tDCS with motor imagery after ACL reconstruction: a study proposal',lab:'CogSci:IN 뇌인지과학데이터분석 project team, 2025-1. A student society activity.',
+ sum:'A proposed pre–post fMRI design: prefrontal tDCS (2 mA, 20 minutes, three times a week for two weeks) with action observation and motor imagery, in people after ACL reconstruction and matched controls. A design only; the study was not carried out.',
+ bg:'A proposal on whether prefrontal tDCS, combined with action observation and motor imagery (AOMI), changes brain activation and motor performance after ACL reconstruction.',
+ how:'Planned as a pilot with two people after ACL reconstruction and four age- and sex-matched controls, all right-handed and with a KVIQ-20 score of 50 or higher. fMRI, motor performance tests and questionnaires before and after two weeks of tDCS (2 mA, 20 minutes, three times a week) with AOMI tasks.',
+ resk:'Expected outcomes (not results)',res:['Neurophysiological: higher DLPFC and SMA activation and stronger connectivity of motor-related regions.','Behavioral: better performance on the motor tests, such as the Y-Balance test.','Subjective: more vivid motor imagery and more confidence in joint control.','Feasibility: tolerability of tDCS and adherence.','The study was not carried out.'],
+ role:'My topic in the team presentation, May 26, 2025.',links:[['Cover and my slides (PDF)','archive/presentations/cogsciin-2025-1-tdcs-aomi.pdf']],
+ imgs:[['archive/presentations/cogsciin-2025-1-tdcs-aomi.jpg','First slide of the proposal: participants and design']]},
+
+{id:'space-omics',cat:'reviews',soc:1,d:['neuro'],s:'2026-03',e:'2026-06',when:'Mar – Jun 2026 · CogSci:IN',
+ title:'Space radiation, omics and brain change: a review',lab:'CogSci:IN team session on space neuroscience, 2026-1, with Joohwa Moon. A student society activity.',
+ sum:'A review written from our team presentation: how space radiation and altered gravity may change the central nervous system, and why spatial multiomics and shared data resources matter for studying it.',
+ bg:'Human cognition has mostly been studied under Earth’s gravity and magnetic protection. On long missions, space radiation and altered gravity may disturb the central nervous system at structural, synaptic, behavioral and molecular levels.',
+ how:'A narrative review written from a CogSci:IN team presentation. It joins literature on the physics of space radiation, on CNS changes in animal models, and on recent space omics resources: the Space Omics and Medical Atlas (SOMA) and a spatial multiomics study of spaceflown mice.',
+ resk:'What the review argues',res:['In animal studies, heavy-ion exposure has been linked to fewer dendritic spines, suppressed long-term potentiation and impaired learning; a low proton dose slowed set-shifting in male rats.','The effects are not uniform: they depend on particle type, dose, dose rate, species, sex and task.','In the spatial multiomics study the review centres on, flight and ground-control mice differed in 4,057 genes, 3,208 of them in deeper cortical regions, which points to regional vulnerability.','Brain change in space is better read as cumulative molecular and metabolic disturbance than as a single lesion, so radiation is a systems neuroscience problem as well as a shielding problem.','Its proposal: collect dosimetry, mission-relevant cognitive testing and spatial omics together, on standardized biobanks.','A literature review in a student society journal: no data were collected, and it is not peer-reviewed.'],
+ role:'Corresponding author and team lead. CogSci:IN Journal, Vol. 4 (2026-1), pp. 194–202.',links:[['DOI · 10.5281/zenodo.24619726','https://doi.org/10.5281/zenodo.24619726'],['Society journal pages (PDF)','archive/journal/cogsciin-journal-2026-1-space-omics.pdf']],
+ imgs:[['archive/presentations/journal-2026-1-space-omics.jpg','First page of the review: title and abstract'],['archive/presentations/journal-2026-1-space-omics-fig.jpg','Table 1 and Figure 1 of the review: from spaceflight exposures to CNS mechanisms and cognition']]},
+
+/* social innovation */
+{id:'welora',cat:'social',d:['access','pt'],s:'2025-07',e:null,when:'Jul 2025 – now',photo:1,
+ title:'WELORA',lab:'Founding team member · IHEI Workstation · developmental rehabilitation platform · Team lead: Yunjeong Jeong.',
+ sum:'A platform for families of children with developmental disabilities: its app lets caregivers compare rehabilitation centers by service type, per-session fee, voucher eligibility and class preview videos, and book trial sessions.',
+ how:'I **named the project** and contributed to its initial psychomotor-based program concept, conducted user interviews on barriers to rehabilitation, and contributed to **two caregiver surveys** that set the app’s feature priorities.',
+ resk:'Outcome (team)',res:['The team launched the app on Google Play and the App Store in 2026.','Top Excellence Award, LOOKIE 2026 Start-up Demo Day.','Grand Prize, Semi-Demo Day, Social Venture Startup Society AIM.','Excellence Award, 2025 IHEI Summer Workstation.'],
+ role:'Founding team member.',links:[['WELORA website','https://6a30d37bca52e89dfbc7d3c6--weloranewcenter.netlify.app/'],['Instagram','https://www.instagram.com/welora_official/']],
+ imgs:[['img/welora.jpg','Excellence Award, 2025 IHEI Summer Workstation.'],['archive/certs/welora-award.jpg','Award announcement']]},
+
+{id:'ieum',cat:'social',d:['access','pt'],s:'2026-09',e:null,when:'Sep 2026 – now',em:'Ieum 이음',
+ title:'Ieum (이음)',lab:'2026 Fall IHEI Workstation, Institute for Higher Education Innovation, Yonsei University.',
+ sum:'An ongoing Workstation project to develop a program for telerehabilitation and exercise guidance.',
+ bg:'Because the Medical Service Act limits rehabilitation services by non-clinicians, the team adjusted its direction to a non-clinical exercise guidance and education tool.',
+ how:'I lead a **four-member team** through a review of telerehabilitation in Korea (regulation, reimbursement, physical therapist scope of practice) and needs assessments with clinicians, patients and caregivers.',
+ role:'Team leader. Ongoing.',links:[],imgs:[]},
+
+{id:'kesg',cat:'social',d:['sport','pt','access'],s:'2024-10',e:'2024-12',when:'Oct – Dec 2024',photo:1,
+ title:'K-ESG Social Lab · Team 바른 PT',lab:'“ALL 바른 헬스케어 for youth” · University Innovation Support Program, Kyungnam University · Advisor: Prof. Yun Hee Sung.',
+ sum:'Sedentary behavior and musculoskeletal health in adolescents and young adults: a seven-domain survey that led to a corrective exercise program.',
+ how:'I led a **six-member team** (five physical therapy students and one physical education student). We built a seven-domain survey covering daily habits, activity, stress, pain and discomfort, autonomic symptoms and self-rated health, then designed a corrective exercise program for the neck, shoulders, lower back, knees and ankles. We filmed each exercise and linked the videos by QR code from a health-education poster. Our plan to run sessions in schools fell through when the schools declined, so we widened the audience to young adults and moved delivery to media.',
+ resk:'Output',res:['Ten posters in seven campus buildings and a YouTube channel.','Poster survey respondents rated the material 4.6 / 5 on average, though there were few of them.','Learned: get school approval early; a wider audience; a seminar format for future rounds.','The team received the Excellence Award in Activity.'],
+ role:'Team leader.',links:[],
+ imgs:[['img/kesg-blur.jpg','K-ESG Social Lab final presentation, Dec 2024.'],['archive/kyungnam/kesg-poster.jpg','Health-education poster'],['archive/kyungnam/kesg-exercise-demo-blur.jpg','Exercise demonstration']]},
+
+/* societies & teams */
+{id:'cogsciin',cat:'community',d:['access','neuro','psych'],s:'2025-03',e:null,when:'Mar 2025 – now',photo:1,
+ title:'CogSci:IN, Cognitive Science Academic Society',lab:'Member (2025-1) · Vice President (2025-2) · President (2026-1) · Advisory Board (2026-2).',
+ sum:'I joined as a member in Mar 2025, then served as Vice President and President.',
+ how:'I conceived and first proposed the **STEM Union**, Yonsei’s first joint academic exchange among STEM student societies. As Vice President I organized an **open lecture on the neuroscience of pain** (Nov 21, 2025, Science Hall, Yonsei): we invited a practicing physical therapist so that what the society studies could reach people outside it.',
+ resk:'Output',res:['1st STEM Union, Aug 2026: about 70 students, 31 posters and five faculty members.','Led the Motor & Behavior project and the Neuroanatomy advanced study.','A review on the neuroscience of pain in the society’s 2025-2 journal.'],
+ role:'Member, Vice President, President, Advisory Board.',links:[],
+ imgs:[['archive/cogsciin/pain-lecture-audience.jpg','Open lecture on the neuroscience of pain · Nov 21, 2025 · Science Hall, Yonsei'],['archive/presentations/open-session-photo.jpg','CogSci:IN Open Session, Feb 2026.']]},
+
+{id:'ku-pioneers',cat:'community',d:['pt','access'],s:'2024-09',e:'2025-06',when:'Sep 2024 – 2025',
+ title:'Founder, KU PIONEERS',lab:'English Communication and Pre-Global Physiotherapist Society, Kyungnam University.',
+ sum:'Founded on returning to Kyungnam in Fall 2024 and led as president that semester (advisor: Prof. Yun Hee Sung).',
+ how:'I set the club’s objectives and ran **8–9 activities a semester for 11 members** with 4 executive officers: English practice through free-talking, games and storytelling, and workshops on North American physical therapy licensure, graduate admissions and global healthcare systems. The society continued through the first semester of 2025, after my transfer.',
+ role:'Founder and president, Fall 2024.',links:[],imgs:[['archive/kyungnam/ku-pioneers-logo.jpg','KU PIONEERS emblem · Fall 2024']]},
+
+{id:'mind',cat:'community',d:['pt','neuro'],s:'2024-09',e:'2024-12',when:'Sep – Dec 2024',
+ title:'Member, MIND (formerly MOVE)',lab:'Orthopedic physical therapy academic society, Kyungnam University · Advisor: Prof. Hyunsik Yoon.',
+ sum:'Presented on hand arthrology and its neurological relations.',
+ how:'CMC, MCP and IP joint structure and kinematics, and the deformities that follow radial, median and ulnar nerve injury. Reviewed research on haptic neurocognitive rehabilitation with the ReHapticknob robot, and discussed proprioceptive retraining including the Perfetti method and the Hagert protocol.',
+ role:'Member and presenter.',links:[],imgs:[['archive/kyungnam/mind-activity-certificate.jpg','Activity certificate']]},
+
+{id:'ironbats',cat:'community',d:['sport'],s:'2025-03',e:null,when:'Mar 2025 – now',photo:1,
+ title:'Ironbats (쇠방망이)',lab:'College of Engineering baseball club, Yonsei University.',
+ sum:'Corner infielder and catcher; I assist pitchers’ training. As team manager I produce the club’s graphics, game-day announcements and video.',
+ resk:'Season',res:['The team finished 1st overall in the 2026 YBO (Yonsei Baseball Organization) regular season.'],
+ role:'Player, playing coach and team manager.',links:[],
+ imgs:[['archive/ironbats/regular-season-1st.jpg','Regular season, 1st overall · Instagram announcement · 2026 YBO'],['archive/ironbats/postseason-emblem.jpg','2026 Postseason emblem · logo design, navy and gold club colors']]},
+
+/* clinical */
+{id:'clinical',cat:'clinical',d:['pt'],s:'2022-10',e:'2024-07',when:'2022 – 2024',photo:1,
+ title:'Clinical observation and physical therapy aide',lab:'Osaka · New York · Busan.',
+ sum:'Outpatient rehabilitation in Osaka and New York, and alternative military service as a physical therapy aide in Busan.',
+ resk:'Hours',res:['Feb 2024 · NEURO Studio, Osaka · outpatient stroke rehabilitation · 6 hours.','Sep – Oct 2023 · Medihub Physical Therapy, Jamaica, NY · orthopedic outpatient · 172 hours.','Sep – Oct 2023 · Professional Physical Therapy, Kew Gardens, NY · neurologic and post-surgical · 28 hours.','Oct 2022 – Jul 2024 · Pyeong-Hwa Sanitarium for Elderly, Busan · physical therapy aide (alternative military service) · 427 hours.'],
+ role:'Observer; physical therapy aide.',links:[],
+ imgs:[['archive/clinical/neuro-team.jpg','With the therapists · NEURO Studio, Osaka'],['archive/clinical/professional-pt-ny.jpg','Professional Physical Therapy · Kew Gardens, NY · Oct 2023'],['archive/clinical/service-2023.jpg','With fellow service workers · Late 2023']]},
+];
+
+/* ---------- helpers ---------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const md = s => esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+const ym = s => s ? +s.slice(0,4) + (+s.slice(5,7)-1)/12 : 9999;
+const col = p => DISC[p.d[0]][1];
+const sorted = [...P].sort((a,b)=> ym(b.e||'9999-12')-ym(a.e||'9999-12') || ym(b.s)-ym(a.s));
+const st = {cat:'all', disc:new Set(), q:'', view: /view=timeline/.test(location.search) ? 'list' : 'grid'};
+
+$('#sub').textContent = `${P.length} projects, ${Math.min(...P.map(p=>+p.s.slice(0,4)))}–2026: research, reviews, social innovation, societies and the clinic. Each one states my role as it was.`;
+
+function photo(p, cls='rr-photo'){
+  if(!p.imgs.length) return `<span class="${cls} none"><em>${esc(p.em||p.title)}</em></span>`;
+  return `<span class="${cls}${p.photo?' photo':''}"><img src="${IMG(p.imgs[0][0])}" alt="" loading="lazy" decoding="async"></span>`;
+}
+function match(p){
+  if(st.cat!=='all' && p.cat!==st.cat) return false;
+  if(st.disc.size && !p.d.some(d=>st.disc.has(d))) return false;
+  if(st.q){ const h=[p.title,p.lab,p.sum,p.role,p.when,p.bg,p.how,(p.res||[]).join(' ')].join(' ').toLowerCase(); if(!st.q.toLowerCase().split(/\s+/).every(w=>h.includes(w))) return false; }
+  return true;
+}
+function controls(){
+  $('#cats').innerHTML = CATS.map(([k,l])=>`<button type="button" class="pill" data-cat="${k}" aria-pressed="${st.cat===k}">${l} <b>${k==='all'?P.length:P.filter(p=>p.cat===k).length}</b></button>`).join('');
+  $('#discs').innerHTML = Object.entries(DISC).map(([k,[n,c]])=>`<button type="button" class="pill dpill" style="--c:${c}" data-disc="${k}" aria-pressed="${st.disc.has(k)}"><i></i>${n}</button>`).join('');
+  document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.view===st.view));
+}
+function render(){
+  controls();
+  const list = sorted.filter(match);
+  $('#count').textContent = `${list.length} of ${P.length}`;
+  const used = new Set(list.flatMap(p=>p.d));
+  $('#disc').style.setProperty('--c', st.disc.size===1 ? DISC[[...st.disc][0]][1] : 'var(--c-neuro)');
+  if(!list.length){ $('#out').innerHTML = `<p class="empty">No project matches. Try another word or clear a filter.</p>`; return; }
+  if(st.view==='grid'){
+    $('#out').innerHTML = `<div class="grid">${list.map((p,i)=>`<a class="rr-card" href="#${p.id}" data-open="${p.id}" style="--c:${col(p)};--i:${i};--r:${(i%3-1)*1.2}deg">${photo(p)}<span class="rr-label"><small>${esc(p.when)}</small><b>${esc(p.title)}</b><i>${esc(p.role)}</i><span class="more">Details and materials +</span></span></a>`).join('')}</div>`;
+  } else {
+    const by={}; list.forEach(p=>{const y=p.e?p.e.slice(0,4):'Now';(by[y]=by[y]||[]).push(p)});
+    const ys=Object.keys(by).sort((a,b)=>(b==='Now')-(a==='Now')||b-a); let i=0;
+    $('#out').innerHTML = `<div class="list">${ys.map(y=>`<h2 class="yr">${y}</h2>${by[y].map(p=>`<a class="li" href="#${p.id}" data-open="${p.id}" style="--c:${col(p)};--i:${i++}"><small>${esc(p.when)}</small><span><b>${esc(p.title)}</b><i>${esc(p.role)}</i></span>${photo(p,'th')}</a>`).join('')}`).join('')}</div>`;
+  }
+}
+
+/* ---------- detail panel (same structure and opening motion as the home page) ---------- */
+let lastFocus=null;
+function panel(p, from){
+  const i = sorted.indexOf(p), prev = sorted[i-1], next = sorted[i+1];
+  const k = (t, body) => body ? `<p class="rp-k">${t}</p>${body}` : '';
+  const text = `
+    <p class="rc-when">${esc(p.when)}</p>
+    <h3>${esc(p.title)}</h3>
+    <p class="rp-lab">${esc(p.lab).replace(/Prof\. /g,'Prof.&nbsp;')}</p>
+    <div class="rp-tags">${p.d.map(d=>`<span style="--d:${DISC[d][1]}"><i></i>${DISC[d][0]}</span>`).join('')}</div>
+    <p class="rp-sum">${md(p.sum)}</p>
+    ${k('Background', p.bg && `<p>${md(p.bg)}</p>`)}
+    ${k('What was done', p.how && `<p>${md(p.how)}</p>`)}
+    ${k(p.resk||'Main results', p.res && `<ul class="rp-res">${p.res.map(r=>`<li>${md(r)}</li>`).join('')}</ul>`)}
+    ${k('Role and output', `<p>${md(p.role)}</p>`)}
+    ${p.links.length?`<p class="rp-links">${p.links.map(([l,h])=>`<a href="${URL_(h)}" target="_blank" rel="noreferrer">${esc(l)} ↗</a>`).join('')}</p>`:''}`;
+  const media = p.imgs.length ? p.imgs.map(([s,a])=>`<figure class="pic"><button type="button" class="zoom" data-zoom aria-label="Enlarge: ${esc(a)}"><img src="${IMG(s)}" alt="${esc(a)}" loading="lazy"></button><figcaption>${esc(a)}</figcaption></figure>`).join('')
+    : `<p class="rp-none">No poster or photo for this entry yet.</p>`;
+  $('#layer').innerHTML = `<div class="rp-wrap" data-wrap><div class="rp" role="dialog" aria-modal="true" aria-label="${esc(p.title)}" style="--c:${col(p)}">
+    <button type="button" class="rp-x" data-close aria-label="Close">×</button>
+    <div class="rp-text">${text}</div><div class="rp-media">${media}</div>
+    <div class="rp-nav">${prev?`<button type="button" data-go="${prev.id}">← ${esc(prev.title)}</button>`:'<span></span>'}${next?`<button type="button" data-go="${next.id}">${esc(next.title)} →</button>`:'<span></span>'}</div>
+  </div></div>`;
+  document.body.style.overflow='hidden';
+  const rp = $('.rp'); $('.rp-x').focus({preventScroll:true});
+  if(from && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    const n = rp.getBoundingClientRect();
+    rp.style.transformOrigin='0 0'; rp.style.transition='none';
+    rp.style.transform=`translate(${from.left-n.left}px, ${from.top-n.top}px) scale(${Math.max(.02,from.width/n.width)}, ${Math.max(.02,from.height/n.height)})`;
+    requestAnimationFrame(()=>requestAnimationFrame(()=>{ rp.style.transition='transform 360ms cubic-bezier(.23,1,.32,1)'; rp.style.transform='none'; }));
+  }
+  document.title = `${p.title} · Projects · Suho Hyun`;
+}
+function closePanel(){
+  $('#layer').innerHTML=''; document.body.style.overflow='';
+  document.title='Projects · Suho Hyun — Rehabilitation Science';
+  if(location.hash) history.pushState(null,'',location.pathname+location.search);
+  lastFocus && lastFocus.focus({preventScroll:true});
+}
+function route(from){
+  const p = P.find(x=>x.id===location.hash.slice(1));
+  if(p) panel(p, from); else if($('.rp-wrap')){ $('#layer').innerHTML=''; document.body.style.overflow=''; }
+}
+
+/* image zoom */
+function zoom(img){
+  const lb=document.createElement('div'); lb.className='lb'; lb.innerHTML=`<img src="${img.src}" alt="${esc(img.alt)}"><p>${esc(img.alt)}</p>`;
+  document.body.appendChild(lb); document.documentElement.classList.add('zoomed');
+  const f=img.getBoundingClientRect(), big=lb.querySelector('img');
+  big.onload = big.onload || null;
+  requestAnimationFrame(()=>{ const t=big.getBoundingClientRect(); if(t.width) big.animate([{transform:`translate(${f.left+f.width/2-t.left-t.width/2}px,${f.top+f.height/2-t.top-t.height/2}px) scale(${f.width/t.width})`},{transform:'none'}],{duration:360,easing:'cubic-bezier(.23,1,.32,1)'}); });
+  lb.onclick=()=>{ lb.remove(); document.documentElement.classList.remove('zoomed'); };
+}
+
+/* events */
+document.addEventListener('click', e=>{
+  const t = e.target.closest('[data-cat],[data-disc],[data-view],[data-open],[data-close],[data-go],[data-zoom],[data-wrap]');
+  if(!t) return;
+  if(t.dataset.cat){ st.cat=t.dataset.cat; render(); }
+  else if(t.dataset.disc){ st.disc.has(t.dataset.disc)?st.disc.delete(t.dataset.disc):st.disc.add(t.dataset.disc); render(); }
+  else if(t.dataset.view){ st.view=t.dataset.view; history.replaceState(null,'',(st.view==='list'?'?view=timeline':location.pathname)+location.hash); render(); }
+  else if(t.dataset.open){ e.preventDefault(); lastFocus=t; history.pushState(null,'','#'+t.dataset.open); route(t.getBoundingClientRect()); }
+  else if(t.dataset.go){ history.replaceState(null,'','#'+t.dataset.go); route(); }
+  else if(t.hasAttribute('data-close')) closePanel();
+  else if(t.hasAttribute('data-zoom')) zoom(t.querySelector('img'));
+  else if(t.hasAttribute('data-wrap') && e.target===t) closePanel();
+});
+$('#q').addEventListener('input', e=>{ st.q=e.target.value.trim(); render(); });
+addEventListener('keydown', e=>{
+  if(e.key==='/' && document.activeElement!==$('#q') && !$('.rp-wrap')){ e.preventDefault(); $('#q').focus(); }
+  if(e.key==='Escape'){ const lb=$('.lb'); if(lb) lb.click(); else if($('.rp-wrap')) closePanel(); }
+});
+addEventListener('popstate', ()=>route());
+render(); route();
+}
+</script>
+</body>
+</html>

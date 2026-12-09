@@ -111,7 +111,11 @@
     }
     gsvg.style.transform = 'rotate(' + REND + 'deg)';
     new IntersectionObserver(function (e) { gOn = e[0].isIntersecting; if (gOn && !gRaf) gRaf = requestAnimationFrame(junction); }).observe(gap);
-    function hint() { if (rHint) rHint.style.opacity = work.getBoundingClientRect().bottom < innerHeight - 4 ? '0' : ''; }
+    function hint() {
+      var away = work.getBoundingClientRect().bottom < innerHeight - 4, ra = work.querySelector('.rr-all');
+      if (rHint) rHint.style.opacity = away ? '0' : '';
+      if (ra) { ra.style.transition = 'opacity .35s ease'; ra.style.opacity = away ? '0' : ''; ra.style.pointerEvents = away ? 'none' : ''; }
+    }
     addEventListener('scroll', hint, { passive: true }); hint();
 
     var els = [].slice.call(sec.querySelectorAll('.rr-card')), svg = sec.querySelector('.rr-disc svg');
@@ -208,6 +212,7 @@
       ra.className = 'pf-all rr-all'; ra.href = 'projects.html?cat=research';
       ra.innerHTML = 'See all research <span aria-hidden="true">→</span>';
       rStage.appendChild(ra);
+      if (typeof hint === 'function') hint();
     }
     /* arriving at ./#projects from another page: go there once the intro has let go of the scroll */
     if (location.hash === '#projects') {

@@ -45,7 +45,9 @@
     var work = document.getElementById('work'), practice = document.getElementById('practice');
     if (!work || !practice) return false;
 
-    var list = window.PROJECTS.slice().sort(function (a, b) { return ym(b.e || '9999-12') - ym(a.e || '9999-12') || ym(b.s) - ym(a.s); });
+    /* on the home page: the CogSci:IN study projects and the symposium talk; Research shows the studies and placements,
+       Practice the ventures and societies, so nothing appears twice. projects.html keeps the full list. */
+    var list = window.PROJECTS.filter(function (p) { return p.soc; }).sort(function (a, b) { return ym(b.e || '9999-12') - ym(a.e || '9999-12') || ym(b.s) - ym(a.s); });
     var N = list.length, first = Math.min.apply(null, list.map(function (p) { return +p.s.slice(0, 4); }));
     var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
@@ -54,11 +56,13 @@
     var rD = rPath ? rPath.getAttribute('d') : 'M500,500 m-410,0 a410,410 0 1,1 820,0 a410,410 0 1,1 -820,0';
     var rWords = rTP ? rTP.textContent : 'RESEARCH · STUDIES, PLACEMENTS, STUDY PROJECTS · 2021–2026 · ';
     var rLen = (rTP && rTP.getAttribute('textLength')) || '2560';
+    var REND = -(work.querySelectorAll('.rr-card').length - 1) * 60; /* where Research's ring stops turning */
+    var spin = function () { return window.__pfSpin || 0; };
     var researchCol = function () { return getComputedStyle(work).getPropertyValue('--c').trim() || '#8b7bff'; };
     var sec = document.createElement('section');
     sec.id = 'projects'; sec.className = 'rr pf' + (reduced ? ' still' : '');
     sec.style.height = 'calc(100vh + ' + N + ' * ' + STEP + 'vh)';
-    var ring = 'PROJECTS · RESEARCH, REVIEWS, SOCIAL INNOVATION, SOCIETIES, CLINIC · ' + first + '–2026 · ';
+    var ring = 'PROJECTS · COGSCI:IN STUDY PROJECTS AND TALKS · ' + first + '–2026 · '; /* about as long as Research's ring */
     var cards = list.map(function (p, i) {
       var ph = p.imgs.length
         ? '<span class="rr-photo"><img src="' + img(p.imgs[0][0]) + '" alt="" loading="lazy" decoding="async"' + (p.photo ? ' style="object-position:50% 35%"' : '') + '></span>'
@@ -74,9 +78,9 @@
         '<text class="pf-w pf-wp"><textPath href="#pf-ring" textLength="2560" lengthAdjust="spacing">' + ring + '</textPath></text></svg></div>' +
         '<div class="pf-row">' + cards + '</div>' +
         '<p class="rr-hint">Keep scrolling <span aria-hidden="true">↓</span></p>' +
-        '<div class="pf-head"><p class="label">All projects</p><h2>Projects</h2>' +
-        '<p class="sub">' + N + ' projects, ' + first + '–2026: research, reviews, social innovation, societies and the clinic. Each one states my role as it was.</p></div>' +
-        '<div class="pf-side"><p class="pf-count"><b>01</b> / ' + String(N).padStart(2, '0') + '</p><a class="pf-all" href="projects.html">See all ' + N + ' <span aria-hidden="true">→</span></a></div>' +
+        '<div class="pf-head"><p class="label">Study projects</p><h2>Projects</h2>' +
+        '<p class="sub">' + N + ' CogSci:IN study projects and talks, ' + first + '–2026: reviews, proposals and team projects. Each one says what it was.</p></div>' +
+        '<div class="pf-side"><p class="pf-count"><b>01</b> / ' + String(N).padStart(2, '0') + '</p><a class="pf-all" href="projects.html">All ' + window.PROJECTS.length + ' projects <span aria-hidden="true">→</span></a></div>' +
       '</div>';
     var gap = document.createElement('div');
     gap.className = 'pf-gap'; gap.setAttribute('aria-hidden', 'true');
@@ -90,6 +94,23 @@
     practice.parentNode.insertBefore(sec, practice);
     window.dispatchEvent(new Event('resize'));
     if (reduced) return true;
+
+    /* While the whole circle is on screen, the ring turns by itself (all three slices together),
+       and Research's "Details and materials" line fades as its stage leaves. */
+    var gsvg = gap.querySelector('svg'), rHint = work.querySelector('.rr-hint');
+    if (rHint) rHint.style.transition = 'opacity .35s ease';
+    var gOn = false, gRaf = 0, last = 0, SPEED = 9; /* degrees per second */
+    function junction(now) {
+      gRaf = 0; if (!gOn) { last = 0; return; }
+      gRaf = requestAnimationFrame(junction);
+      var dt = last ? Math.min(0.05, (now - last) / 1000) : 0; last = now;
+      window.__pfSpin = (window.__pfSpin || 0) + SPEED * dt;
+      gsvg.style.transform = 'rotate(' + (REND + window.__pfSpin).toFixed(2) + 'deg)';
+    }
+    gsvg.style.transform = 'rotate(' + REND + 'deg)';
+    new IntersectionObserver(function (e) { gOn = e[0].isIntersecting; if (gOn && !gRaf) gRaf = requestAnimationFrame(junction); }).observe(gap);
+    function hint() { if (rHint) rHint.style.opacity = work.getBoundingClientRect().bottom < innerHeight - 4 ? '0' : ''; }
+    addEventListener('scroll', hint, { passive: true }); hint();
 
     var els = [].slice.call(sec.querySelectorAll('.rr-card')), svg = sec.querySelector('.rr-disc svg');
     var hint = sec.querySelector('.rr-hint'), count = sec.querySelector('.pf-count b');
@@ -113,7 +134,7 @@
         el.style.filter = blur > 0.4 ? 'blur(' + blur.toFixed(1) + 'px)' : '';
         el.style.opacity = a > 2.4 ? '0' : '1';
       });
-      svg.style.transform = 'rotate(' + (t * 60).toFixed(2) + 'deg)';
+      svg.style.transform = 'rotate(' + (REND + t * 60 + spin()).toFixed(2) + 'deg)';
       /* the whole circle keeps Research's colour until this section is fully in place, then takes the card's */
       var col = r.top > 1 ? researchCol() : COL[list[Math.round(t)].d[0]];
       if (col !== lastCol) { lastCol = col; sec.style.setProperty('--c', col); gap.style.setProperty('--c', researchCol()); }

@@ -1,6 +1,6 @@
 /* Shared project list: used by projects.html and the Projects strip on the home page. */
 window.PROJECTS = (function(){
-return [
+var L = [
 {id:'community-eeg',cat:'research',d:['neuro','psych','access'],s:'2026-06',e:null,when:'Jun 2026 – now',em:'bioRxiv preprint 2026',
  title:'Community-based EEG study of adults with developmental disabilities',lab:'Yonsei Social Engagement Fund, with Yunjeong Jeong.',
  sum:'A probabilistic reversal learning task with resting-state EEG at a community day-service center.',
@@ -180,4 +180,8 @@ return [
  role:'Observer; physical therapy aide.',links:[],
  imgs:[['archive/clinical/neuro-team.jpg','With the therapists · NEURO Studio, Osaka'],['archive/clinical/professional-pt-ny.jpg','Professional Physical Therapy · Kew Gardens, NY · Oct 2023'],['archive/clinical/service-2023.jpg','With fellow service workers · Late 2023']]},
 ];
+/* top-level groups: Research (studies and placements), Extracurricular (CogSci:IN study projects and talks),
+   Practice (ventures, societies, team), Clinic */
+L.forEach(function (p) { p.cat = p.soc ? 'extra' : (p.cat === 'social' || p.cat === 'community') ? 'practice' : p.cat; });
+return L;
 })();

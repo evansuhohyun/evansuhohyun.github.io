@@ -58,7 +58,7 @@ a{color:inherit}button{font:inherit;color:inherit}img{display:block;max-width:10
 <body>
 <header class="nav">
   <a href="./" class="mark">SUHO HYUN <span>현수호</span></a>
-  <nav aria-label="Sections"><a href="./#path">Disciplines</a><a href="./#work">Research</a><a href="./#projects">Projects</a><a href="./#practice">Practice</a><a href="./#next">Next</a><a href="./#contact">Contact</a></nav>
+  <nav aria-label="Sections"><a href="./#path">Disciplines</a><a href="./#work">Research</a><a href="./#projects">Extracurricular</a><a href="./#practice">Practice</a><a href="./#next">Next</a><a href="./#contact">Contact</a></nav>
   <div class="tools"><a class="pill" href="Suho_Hyun_CV.pdf" target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span></a><a class="vswitch" href="reading.html"><span>Reading mode</span><i aria-hidden="true"></i></a></div>
 </header>
 
@@ -77,11 +77,11 @@ a{color:inherit}button{font:inherit;color:inherit}img{display:block;max-width:10
 </style>
 <section class="hero" aria-label="Projects">
   <div class="rr-head">
-    <p class="kick">05 — Projects</p>
+    <p class="kick">Archive — all projects</p>
     <h1>Projects</h1>
     <p class="sub" id="sub"></p>
   </div>
-  <div class="rr-disc" id="disc" aria-hidden="true"><svg viewBox="0 0 1000 1000"><defs><path id="ring" d="M500,500 m-410,0 a410,410 0 1,1 820,0 a410,410 0 1,1 -820,0"/></defs><text><textPath href="#ring">RESEARCH · REVIEWS · SOCIAL INNOVATION · SOCIETIES · CLINIC · RESEARCH · REVIEWS · </textPath></text></svg></div>
+  <div class="rr-disc" id="disc" aria-hidden="true"><svg viewBox="0 0 1000 1000"><defs><path id="ring" d="M500,500 m-410,0 a410,410 0 1,1 820,0 a410,410 0 1,1 -820,0"/></defs><text><textPath href="#ring" textLength="2560" lengthAdjust="spacing">RESEARCH · EXTRACURRICULAR · PRACTICE · CLINIC · 2021–2026 · </textPath></text></svg></div>
 </section>
 
 <style>
@@ -104,14 +104,33 @@ a{color:inherit}button{font:inherit;color:inherit}img{display:block;max-width:10
 .search input:focus{border-color:#ffffff66}
 .search input::placeholder{color:var(--ink-3)}
 .count{font:500 11px/1.3 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
-@media (max-width:640px){.chips.cats{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 calc(var(--pad)*-1);padding:0 var(--pad)}.chips.cats::-webkit-scrollbar{display:none}.chips .pill{flex:none}}
+/* category index: the Practice list on the home page (.rows-list / .row) with its cursor photo (.peek) */
+.cx{list-style:none;margin:34px 0 0;padding:0;border-top:1px solid var(--rule)}
+.cx li{border-bottom:1px solid var(--rule)}
+.cx button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:52px minmax(0,1.6fr) minmax(0,1fr) auto 22px;align-items:baseline;gap:18px;padding:24px 0;transition:padding .55s var(--ease),opacity .35s}
+.cx button:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:6px}
+.cx .n,.cx .ct{font:500 12px/1 var(--f-mono);color:var(--ink-3);white-space:nowrap}
+.cx b{font:600 clamp(26px,3.4vw,52px)/1.05 var(--f-disp);letter-spacing:-.035em;transition:color .25s}
+.cx .org{color:var(--ink-3);font-size:14px;line-height:1.45}
+.cx .plus{font:400 18px/1 var(--f-body);color:var(--ink-3);transition:transform .35s var(--ease)}
+.cx button:hover{padding-left:20px}
+.cx:hover li:not(:hover) button:not([aria-pressed=true]){opacity:.4}
+.cx button[aria-pressed=true] b{color:var(--c,var(--accent))}
+.cx button[aria-pressed=true] .plus{transform:rotate(45deg);color:var(--ink)}
+.cx .th{display:none}
+@media (max-width:760px){.cx button{grid-template-columns:30px minmax(0,1fr) 64px;gap:10px;padding:18px 0}.cx .org,.cx .ct{grid-column:2}.cx .plus{display:none}
+  .cx .th{display:block;grid-area:1/3/4/4;align-self:center;width:64px;aspect-ratio:1;border-radius:10px;overflow:hidden;background:#fff}.cx .th img{width:100%;height:100%;object-fit:cover}}
+.cx-peek{display:none}
+@media (hover:hover) and (pointer:fine){.cx-peek{display:block;position:fixed;top:-110px;left:28px;z-index:40;width:300px;aspect-ratio:4/3;object-fit:cover;border-radius:10px;pointer-events:none;opacity:0;scale:.7;transition:opacity .35s,scale .5s var(--ease);box-shadow:0 30px 80px #00000080;background:#fff}
+  .cx-peek.on{opacity:1;scale:1}}
 </style>
+<div class="wrap"><ol class="cx" id="cats" aria-label="Categories"></ol></div>
+<img class="cx-peek" id="peek" alt="" aria-hidden="true"><img class="cx-peek" id="peek2" alt="" aria-hidden="true">
 <div class="wrap ctl">
-  <div class="row"><div class="chips cats" id="cats" role="group" aria-label="Category"></div>
+  <div class="row"><p class="count" id="count"></p>
     <div class="seg" role="group" aria-label="View"><button type="button" data-view="grid" aria-pressed="true">Cards</button><button type="button" data-view="list" aria-pressed="false">Timeline</button></div></div>
   <div class="row"><div class="chips" id="discs" role="group" aria-label="Discipline"></div>
     <label class="search"><span class="sr">Search</span><input id="q" type="search" placeholder="Search  /" autocomplete="off"></label></div>
-  <p class="count" id="count"></p>
 </div>
 
 <style>
@@ -192,7 +211,7 @@ footer a{color:var(--ink-2)}
 </style>
 <div id="layer"></div>
 
-<script src="assets/projects-data.js?v=20261209b"></script>
+<script src="assets/projects-data.js?v=20261209d"></script>
 <script>
 {
 /* On the site itself images are relative; anywhere else they are read from the live site. */
@@ -202,7 +221,9 @@ const IMG = p => BASE + 'media/' + p.replace(/\.(jpe?g|png)$/i, '.webp');
 const URL_ = h => /^https?:/.test(h) ? h : BASE + h;
 
 const DISC = {sport:['Sport','var(--c-sport)'],pt:['Physiotherapy','var(--c-pt)'],eng:['Engineering','var(--c-eng)'],neuro:['Neuroscience','var(--c-neuro)'],psych:['Psychology','var(--c-psych)'],access:['Community','var(--c-access)']};
-const CATS = [['all','All'],['research','Research'],['reviews','Reviews & talks'],['social','Social innovation'],['community','Societies & teams'],['clinical','Clinical']];
+const CATS = [['all','All'],['research','Research'],['extra','Extracurricular'],['practice','Practice'],['clinical','Clinic']];
+const CAT_SUB = {all:'Everything, newest first', research:'Studies and placements', extra:'CogSci:IN study projects and talks', practice:'Ventures, societies and a team', clinical:'Observation hours · Osaka, New York, Busan'};
+const CAT_COL = {all:'var(--accent)', research:'var(--c-neuro)', extra:'var(--c-psych)', practice:'var(--c-access)', clinical:'var(--c-pt)'};
 
 /* Text is the text published on the visual site (Research panel) and the reading version. */
 const P = window.PROJECTS;
@@ -217,7 +238,7 @@ const sorted = [...P].sort((a,b)=> ym(b.e||'9999-12')-ym(a.e||'9999-12') || ym(b
 const CAT0 = new URLSearchParams(location.search).get('cat');
 const st = {cat: CATS.some(c=>c[0]===CAT0) ? CAT0 : 'all', disc:new Set(), q:'', view: /view=timeline/.test(location.search) ? 'list' : 'grid'};
 
-$('#sub').textContent = `${P.length} projects, ${Math.min(...P.map(p=>+p.s.slice(0,4)))}–2026: research, reviews, social innovation, societies and the clinic. Each one states my role as it was.`;
+$('#sub').textContent = `${P.length} projects, ${Math.min(...P.map(p=>+p.s.slice(0,4)))}–2026: in four groups: research, extracurricular, practice and the clinic. Each one states my role as it was.`;
 
 function photo(p, cls='rr-photo'){
   if(!p.imgs.length) return `<span class="${cls} none"><em>${esc(p.em||p.title)}</em></span>`;
@@ -230,7 +251,8 @@ function match(p){
   return true;
 }
 function controls(){
-  $('#cats').innerHTML = CATS.map(([k,l])=>`<button type="button" class="pill" data-cat="${k}" aria-pressed="${st.cat===k}">${l} <b>${k==='all'?P.length:P.filter(p=>p.cat===k).length}</b></button>`).join('');
+  $('#cats').innerHTML = CATS.map(([k,l],i)=>{ const ph = pics(k);
+    return `<li><button type="button" data-cat="${k}" aria-pressed="${st.cat===k}" style="--c:${CAT_COL[k]}"><span class="n">${String(i).padStart(2,'0')}</span><b>${l}</b><span class="org">${CAT_SUB[k]}</span><span class="ct">${k==='all'?P.length:P.filter(p=>p.cat===k).length}</span><span class="plus" aria-hidden="true">+</span>${ph.length?`<span class="th"><img src="${IMG(ph[0])}" alt="" loading="lazy"></span>`:''}</button></li>`; }).join('');
   $('#discs').innerHTML = Object.entries(DISC).map(([k,[n,c]])=>`<button type="button" class="pill dpill" style="--c:${c}" data-disc="${k}" aria-pressed="${st.disc.has(k)}"><i></i>${n}</button>`).join('');
   document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.view===st.view));
 }
@@ -302,6 +324,33 @@ function zoom(img){
   big.onload = big.onload || null;
   requestAnimationFrame(()=>{ const t=big.getBoundingClientRect(); if(t.width) big.animate([{transform:`translate(${f.left+f.width/2-t.left-t.width/2}px,${f.top+f.height/2-t.top-t.height/2}px) scale(${f.width/t.width})`},{transform:'none'}],{duration:360,easing:'cubic-bezier(.23,1,.32,1)'}); });
   lb.onclick=()=>{ lb.remove(); document.documentElement.classList.remove('zoomed'); };
+}
+
+/* photos for a category: the first picture of each of its projects, photographs first */
+function pics(k){
+  const items = sorted.filter(p=> (k==='all' || p.cat===k) && p.imgs.length);
+  return [...items.filter(p=>p.photo), ...items.filter(p=>!p.photo)].map(p=>p.imgs[0][0]).slice(0,6);
+}
+/* the cursor photo: follows the pointer with the same lag as the home page, and steps through the category's photos */
+{
+  const a = $('#peek'), b = $('#peek2'); let cur = null, list = [], i = 0, timer = 0, x = 0, y = 0, px = 0, py = 0, front = a, back = b;
+  const show = src => { back.src = IMG(src); back.classList.add('on'); front.classList.remove('on'); [front, back] = [back, front]; };
+  const stop = () => { clearInterval(timer); timer = 0; cur = null; a.classList.remove('on'); b.classList.remove('on'); };
+  $('#cats').addEventListener('pointerover', e => {
+    if (e.pointerType !== 'mouse') return;
+    const btn = e.target.closest('button[data-cat]'); if (!btn || btn.dataset.cat === cur) return;
+    cur = btn.dataset.cat; list = pics(cur); i = 0; clearInterval(timer);
+    if (!list.length) { stop(); return; }
+    show(list[0]);
+    if (list.length > 1 && !matchMedia('(prefers-reduced-motion: reduce)').matches) timer = setInterval(() => { i = (i + 1) % list.length; show(list[i]); }, 800);
+  });
+  $('#cats').addEventListener('pointerleave', stop);
+  addEventListener('pointermove', e => { x = e.clientX; y = e.clientY; }, {passive:true});
+  (function loop(){ requestAnimationFrame(loop); if (!cur) { px = x; py = y; return; } px += (x - px) * .12; py += (y - py) * .12;
+    const t = `translate3d(${px.toFixed(1)}px, ${py.toFixed(1)}px, 0)`; a.style.transform = t; b.style.transform = t; })();
+  /* on touch screens the selected row's thumbnail steps through its photos instead */
+  setInterval(() => { const on = document.querySelector('.cx button[aria-pressed=true] .th img'); if (!on || matchMedia('(hover:hover)').matches) return;
+    const l = pics(st.cat); if (l.length < 2) return; on.dataset.i = ((+on.dataset.i || 0) + 1) % l.length; on.src = IMG(l[on.dataset.i]); }, 1200);
 }
 
 /* events */

@@ -62,9 +62,9 @@
     var spin = function () { return window.__pfSpin || 0; };
     var researchCol = function () { return getComputedStyle(work).getPropertyValue('--c').trim() || '#8b7bff'; };
     var sec = document.createElement('section');
-    sec.id = 'projects'; sec.className = 'rr pf' + (reduced ? ' still' : '');
+    sec.id = 'projects'; sec.className = 'rr pf' + (reduced ? ' still' : ''); sec.setAttribute('aria-label', 'Extracurricular');
     sec.style.height = 'calc(100vh + ' + N + ' * ' + STEP + 'vh)';
-    var ring = 'PROJECTS · COGSCI:IN STUDY PROJECTS AND TALKS · ' + first + '–2026 · '; /* about as long as Research's ring */
+    var ring = 'EXTRACURRICULAR · COGSCI:IN STUDY PROJECTS · ' + first + '–2026 · '; /* about as long as Research's ring */
     var cards = list.map(function (p, i) {
       var ph = p.imgs.length
         ? '<span class="rr-photo"><img src="' + img(p.imgs[0][0]) + '" alt="" loading="lazy" decoding="async"' + (p.photo ? ' style="object-position:50% 35%"' : '') + '></span>'
@@ -80,7 +80,7 @@
         '<text class="pf-w pf-wp"><textPath href="#pf-ring" textLength="2560" lengthAdjust="spacing">' + ring + '</textPath></text></svg></div>' +
         '<div class="pf-row">' + cards + '</div>' +
         '<p class="rr-hint">Keep scrolling <span aria-hidden="true">↓</span></p>' +
-        '<div class="pf-head"><p class="label">Study projects</p><h2>Projects</h2>' +
+        '<div class="pf-head"><p class="label">CogSci:IN · study projects</p><h2>Extracurricular</h2>' +
         '<p class="sub">' + N + ' CogSci:IN study projects and talks, ' + first + '–2026: reviews, proposals and team projects. Each one says what it was.</p></div>' +
         '<div class="pf-side"><p class="pf-count"><b>01</b> / ' + String(N).padStart(2, '0') + '</p><a class="pf-all" href="projects.html">See all ' + window.PROJECTS.length + ' <span aria-hidden="true">→</span></a></div>' +
       '</div>';

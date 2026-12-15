@@ -7,7 +7,7 @@ var L = [
  bg:'Unexpected changes in rules or surroundings often come before challenging behavior in adults with developmental disabilities, yet how they respond to such changes has rarely been measured.',
  how:'At a community day-service center, 12 adults completed a probabilistic reversal learning task, in which the correct choice switches without warning. Nine of them also had resting-state EEG recorded with a 14-channel wireless headset. My part: conceptualization, data collection with participants, and review and editing of the manuscript.',
  res:['Total errors were similar across the 12 participants (31 to 57).','How they erred differed widely: a switch bias index, which sets perseverative against regressive errors, ranged from −0.96 to +0.91.','The resting-state EEG measures were stable between runs (reliability .82 to .99).','A pilot: the sample is small, and the associations between EEG and behavior are exploratory and left to the preprint.'],
- role:'Co-investigator, second author. bioRxiv preprint, Oct 2026.',links:[['bioRxiv preprint (DOI)','https://doi.org/10.64898/2026.10.17.759777']],imgs:[['img/eeg-session.jpg','EEG recording session · head blurred for privacy']],photo:1},
+ role:'Co-investigator, second author. bioRxiv preprint, Oct 2026.',links:[['bioRxiv preprint (DOI)','https://doi.org/10.64898/2026.10.17.759777'],['Project page','https://evansuhohyun.github.io/rule-change-eeg/']],imgs:[['img/eeg-session.jpg','EEG recording session · head blurred for privacy']],photo:1},
 
 {id:'vestibular-stroke',cat:'research',d:['pt','neuro'],s:'2024-09',e:'2024-09',when:'Sep 2024',
  title:'Sitting-position vestibular rehabilitation after subacute stroke',lab:"Prof. Yun Hee Sung's Lab, Kyungnam University.",
